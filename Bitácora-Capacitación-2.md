@@ -10,3 +10,9 @@ consola del resultado.
 
 Si es presionado el botón “B”, todos los movimientos en los
 ejes deben anularse (= 0).
+
+¿Cómo enfrentaste el desafío?
+¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué? 
+¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
+
+¿Qué aprendizajes obtuviste al realizar el desafío?
