@@ -1,3 +1,6 @@
+actividades realizadas respecto al curso:
+
+el desafío semanal:
 Crear un nodo de ROS que se suscriba al tópico donde
 publica el Joystick del Duckiebot.
 
