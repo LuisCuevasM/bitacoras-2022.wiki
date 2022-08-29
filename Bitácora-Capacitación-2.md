@@ -1,18 +1,2 @@
-actividades realizadas respecto al curso:
-
-el desafío semanal:
-Crear un nodo de ROS que se suscriba al tópico donde
-publica el Joystick del Duckiebot.
-
-Mapear al menos 2 ejes (axis) del joystick del rango [-1, 1] a
-los rangos [0, 1], [-pi/2, pi/2], [-10, 10], y hacer prints en la
-consola del resultado.
-
-Si es presionado el botón “B”, todos los movimientos en los
-ejes deben anularse (= 0).
-
-¿Cómo enfrentaste el desafío?
-¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué? 
-¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
-
-¿Qué aprendizajes obtuviste al realizar el desafío?
+Durante la capacitación 2 se introdujo el uso del software ROS el cual es una herramienta que ayuda a crear aplicaciones para robótica, especialmente en la creación de nodos y la suscripción de tópicos. El desafío semanal fue crear un nodo que se suscriba al tópico donde publica el Joystick del Duckiebot y mapear al menos 2 ejes (axis) del joystick del rango [-1, 1] a los rangos [0, 1], [-pi/2, pi/2], [-10, 10], y hacer prints en la consola del resultado también teniendo en cuenta que, Si es presionado el botón “B”, todos los movimientos en los ejes deben anularse (= 0).
+Con el grupo de trabajo seguimos los pasos y lo conceptos enseñados en clases los cuales fueron de utilidad, la dificultad del desafío es enfrentarse a un lenguaje de programación nuevo, que es el que utiliza ROS, pero con ayuda y entendiendo bien que hace cada comando se pudo desarrollar exitosamente el desafío.
