@@ -1,12 +1,4 @@
-azdaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-adadaaaaaaaaa
-adadad
+En esta tercera capacitación se revisaron los conceptos de ROS vistos previamente en la capacitación anterior dando fin a la primera fase del proyecto. Para poner en practica los conceptos básicos aprendidos de ROS, se realizó un desafío el cual consistió en crear un nodo de ROS que se suscriba al tópico donde publica el Joystick del Duckiebot y publique en el tópico de las ruedas en otras palabras leer las instrucciones del joystick y con estas mover las ruedas del patomovil. Para esto se mapeo el análogo del joystick a movimiento de ruedas, tal que el robot pueda moverse hacia adelante/atrás y girar, teniendo en cuenta que cuando se presiona el botón “B”, todos los movimientos en los ejes deben anularse.
+Al completar este desafío se afianzo los conocimientos básicos del uso de ROS como la creación de nodos que se suscriban a un tópico y uno nodo que publique en un tópico.
 
-
-
-
-adddddddddd
-addddddd
-adddddddddddddddddd
-
-addddddddddddddddd
+Código usado en el desarrollo del desafío [codigo desafio](https://github.com/LuisCuevasM/bitacoras-2022/blob/main/codigo)
