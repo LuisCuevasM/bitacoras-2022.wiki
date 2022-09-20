@@ -7,18 +7,18 @@ Codigo:
 
 
 
-#!/usr/bin/env python
+	!/usr/bin/env python
 
-import rospy #importar ros para python
-from std_msgs.msg import String, Int32 # importar mensajes de ROS tipo String y tipo Int32
-from geometry_msgs.msg import Twist # importar mensajes de ROS tipo geometry / Twist
-from sensor_msgs.msg import Image # importar mensajes de ROS tipo Image
-import cv2 # importar libreria opencv
-from cv_bridge import CvBridge # importar convertidor de formato de imagenes
-import numpy as np # importar libreria numpy
+	import rospy #importar ros para python
+	from std_msgs.msg import String, Int32 # importar mensajes de ROS tipo String y tipo Int32
+	from geometry_msgs.msg import Twist # importar mensajes de ROS tipo geometry / Twist
+	from sensor_msgs.msg import Image # importar mensajes de ROS tipo Image
+	import cv2 # importar libreria opencv
+	from cv_bridge import CvBridge # importar convertidor de formato de imagenes
+	import numpy as np # importar libreria numpy
 
 
-class Template(object):
+	class Template(object):
 	def __init__(self, args):
 		super(Template, self).__init__()
 		self.args = args
