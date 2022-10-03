@@ -6,7 +6,7 @@ El desafío no se alcanzó a completar el desafío pues, para esto se necesitaba
 
 La idea del funcionamiento es la siguiente:
 
-
+```
 def procesar_img(self, msg):
 		bridge = CvBridge()
 		image = bridge.imgmsg_to_cv2(msg, "bgr8") 
@@ -41,7 +41,7 @@ def procesar_img(self, msg):
 				distancia.z = z
 			else:
 				None
-
+```
 Primero se crea aún nodo en ros que se suscriba a la cámara y que publique las imágenes capturas.
 
 La imagen que le llega a este nodo es procesada por la siguiente función 
