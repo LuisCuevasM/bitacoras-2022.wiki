@@ -15,9 +15,6 @@ def procesar_img(self, msg):
 		mask = cv2.inRange(image_out, lower_limit, upper_limit)
 
 		img_out = cv2.bitwise_and(image, image, mask=mask)
-
-
-
 		#def procesar_img(self, img):
 		# Cambiar espacio de color
 
