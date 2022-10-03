@@ -6,6 +6,7 @@ El desafío no se alcanzó a completar el desafío pues, para esto se necesitaba
 
 La idea del funcionamiento es la siguiente:
 
+
 def procesar_img(self, msg):
 		bridge = CvBridge()
 		image = bridge.imgmsg_to_cv2(msg, "bgr8") 
