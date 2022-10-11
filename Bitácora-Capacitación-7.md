@@ -1,7 +1,7 @@
 En la capacitación 7 estudio el Machine Learning, primero se dio una revisión de los tipos de datos que existen, los tipos de algoritmos más utilizados en Machine Learninglas, aplicaciones y limitaciones de esta.
 La misión semanal fue implementar un detector de patos usando Machine Learning, para esto se usó un programa ya entrenado.
 El código del programa es el siguiente:
-
+```
 class Template (object):
 	def__init__(self, args):
 	super (Template, self).__init__()
@@ -34,3 +34,4 @@ def main():
 
 if_name_ =='_main_':
 	main()
+```
